@@ -1,0 +1,140 @@
+body {
+    font-family: "Poppins", Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background: linear-gradient(135deg, #ffecd2, #fcb69f);
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    min-height: 100vh;
+}
+
+/* Container central com sombra suave */
+.container {
+    width: 90%;
+    max-width: 650px;
+    margin: 40px auto;
+    background: #ffffff;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+    animation: fadeIn 0.5s ease-in-out;
+}
+
+/* Título */
+h1 {
+    text-align: center;
+    color: #ff7f50;
+    font-size: 2em;
+    margin-bottom: 20px;
+}
+
+/* Grupo de inputs */
+.input-group {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+input, select {
+    padding: 12px;
+    border: none;
+    border-radius: 8px;
+    font-size: 1em;
+    background: #f8f8f8;
+    transition: all 0.3s ease;
+}
+
+input:focus, select:focus {
+    background: #fff4e6;
+    box-shadow: 0 0 5px rgba(255, 127, 80, 0.6);
+    outline: none;
+}
+
+/* Botão principal */
+button {
+    padding: 12px;
+    background: linear-gradient(135deg, #ff7f50, #ff5e62);
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-weight: bold;
+    font-size: 1em;
+    cursor: pointer;
+    transition: transform 0.2s ease, background 0.3s ease;
+}
+
+button:hover {
+    transform: scale(1.05);
+    background: linear-gradient(135deg, #ff5e62, #ff7f50);
+}
+
+/* Lista de gastos */
+ul {
+    list-style: none;
+    padding: 0;
+    margin-top: 20px;
+}
+
+li {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px;
+    background: #fdfdfd;
+    border-left: 6px solid #ccc;
+    margin-bottom: 10px;
+    border-radius: 8px;
+    box-shadow: 0 3px 6px rgba(0,0,0,0.05);
+    transition: all 0.3s ease;
+}
+
+/* Cores diferentes para cada categoria */
+li[data-categoria="Alimentação"] { border-left-color: #ff9800; }
+li[data-categoria="Transporte"] { border-left-color: #4caf50; }
+li[data-categoria="Lazer"] { border-left-color: #2196f3; }
+li[data-categoria="Outros"] { border-left-color: #9c27b0; }
+
+li:hover {
+    transform: translateX(4px);
+    background: #fffaf0;
+}
+
+/* Botão de remover */
+li button {
+    background: #ff4d4d;
+    color: white;
+    border: none;
+    padding: 6px 12px;
+    border-radius: 6px;
+    font-size: 0.8em;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+
+li button:hover {
+    background: #cc0000;
+}
+
+/* Texto da categoria */
+.categoria {
+    font-size: 0.85em;
+    color: #666;
+    font-style: italic;
+    margin-left: 6px;
+}
+
+/* Total */
+.total {
+    text-align: right;
+    font-weight: bold;
+    margin-top: 15px;
+    font-size: 1.4em;
+    color: #444;
+}
+
+/* Animação de entrada */
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(-10px); }
+    to { opacity: 1; transform: translateY(0); }
+}

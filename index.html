@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Controle de Gastos</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Controle de Gastos</h1>
+
+        <!-- 🔥 AQUI ESTÁ A MUDANÇA -->
+        <form id="form-gasto" class="form-container">
+            <input type="text" id="descricao" placeholder="Descrição do gasto" required>
+
+            <input type="number" id="valor" placeholder="Valor (R$)" required>
+            
+            <select id="categoria">
+                <option value="Alimentação">Alimentação</option>
+                <option value="Transporte">Transporte</option>
+                <option value="Lazer">Lazer</option>
+                <option value="Outros">Outros</option>
+            </select>
+
+            <!-- 🔥 botão necessário -->
+            <button type="submit">Adicionar</button>
+        </form>
+
+        <h2>Lista de Gastos</h2>
+        <ul id="lista-gastos"></ul>
+
+        <div class="total-container">
+            <h3>Total Gasto: <span id="total">R$ 0,00</span></h3>
+        </div>
+    </div>
+
+    <script type="module" src="./js/app.js"></script>
+</body>
+</html>
